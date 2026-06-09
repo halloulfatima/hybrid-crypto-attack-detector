@@ -155,7 +155,7 @@ L'application s'ouvre automatiquement sur `http://localhost:8501`
 ## 📧 Contact
 
 **Halloul Fatima** — IACS, ENSA Béni Mellal  
-Encadrant : Prof. OUNACHAD — k.ounachad@usms.ac.ma
+Encadrant : Prof. OUNACHAD 
 
 ---
 
